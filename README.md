@@ -2,7 +2,7 @@
 
 End-to-end Quality Assurance and Business Intelligence project analyzing reviewer calibration, error severity trends across evaluation rounds, and production quality KPIs across **414 AI data contributors** and **15,877 production tasks**. Built using **Excel / Google Sheets**, **Python (Pandas)**, and **Looker Studio**.
 
-🔗 **[View Interactive Looker Studio Dashboard]([https://datastudio.google.com/reporting/394e7c3c-79b5-4028-8ad4-36b0904fffa3])**
+🔗 **[View Interactive Looker Studio Dashboard](https://datastudio.google.com/reporting/394e7c3c-79b5-4028-8ad4-36b0904fffa3)**
 
 ---
 
