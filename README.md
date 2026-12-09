@@ -42,10 +42,10 @@ In large-scale AI data annotation pipelines, maintaining high ground-truth accur
 ## 🖼️ Dashboard Preview
 
 ### Page 1 — Reviewer Calibration & QA Audits
-![Reviewer Calibration Dashboard](assets/dashboard_overview.png)
+![Reviewer Calibration Dashboard](Assets/dashboard_overview.png)
 
 ### Page 2 — Trainer Production & Quality KPIs
-![Trainer Production KPIs](assets/trainer_kpis_detail.png)
+![Trainer Production KPIs](Assets/trainer_kpis_detail.png)
 
 ---
 
