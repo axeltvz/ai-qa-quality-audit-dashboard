@@ -42,12 +42,10 @@ In large-scale AI data annotation pipelines, maintaining high ground-truth accur
 ## 🖼️ Dashboard Preview
 
 ### Page 1 — Reviewer Calibration & QA Audits
-![Reviewer Calibration Dashboard](<img width="1261" height="837" alt="Page 1" src="https://github.com/user-attachments/assets/362a21e3-85ce-47aa-ada2-a34348f054a8" />
-)
+![Reviewer Calibration Dashboard](assets/dashboard_overview.png)
 
 ### Page 2 — Trainer Production & Quality KPIs
-![Trainer Production KPIs](<img width="1252" height="826" alt="Page 2" src="https://github.com/user-attachments/assets/b165d2dc-7368-4165-981a-91c041dcfede" />
-)
+![Trainer Production KPIs](assets/trainer_kpis_detail.png)
 
 ---
 
@@ -60,7 +58,7 @@ ai-qa-quality-audit-dashboard/
 │   ├── chart_data_clean.csv                    # Normalized error severity & category dataset
 │   └── trainer_production_metrics_clean.csv    # Anonymized production KPIs for 414 trainers
 ├── notebooks/
-│   └── qa_data_anonymization_and_etl.ipynb     # Python (Pandas) PII anonymization & cleaning script
+│   └── qa_data_anonymization_and_etl.py     # Python (Pandas) PII anonymization & cleaning script
 └── assets/
     ├── dashboard_overview.png                  # Looker Studio Page 1 preview
     └── trainer_kpis_detail.png                 # Looker Studio Page 2 preview
