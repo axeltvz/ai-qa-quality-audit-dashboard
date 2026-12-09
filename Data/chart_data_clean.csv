@@ -1,0 +1,369 @@
+Reviewer Name,Error Severity,Error category,Round number
+Reviewer_11,Major error,No issues,Round 1
+Reviewer_28,Major error,No issues,Round 1
+Reviewer_15,Major error,No issues,Round 1
+Reviewer_03,Major error,Missing a major error,Round 1
+Reviewer_28,Major error,No issues,Round 1
+Reviewer_11,Major error,No issues,Round 1
+Reviewer_11,Major error,No issues,Round 1
+Reviewer_15,Major error,No issues,Round 1
+Reviewer_03,Major error,No issues,Round 1
+Reviewer_03,Major error,No issues,Round 1
+Reviewer_15,Major error,No issues,Round 1
+Reviewer_23,Major error,No issues,Round 1
+Reviewer_23,Major error,No issues,Round 1
+Reviewer_23,Major error,Missing a major error,Round 1
+Reviewer_14,Major error,No issues,Round 1
+Reviewer_14,Major error,No issues,Round 1
+Reviewer_14,Major error,Missing a major error,Round 1
+Reviewer_17,Major error,Task-specific issue,Round 1
+Reviewer_17,Major error,No issues,Round 1
+Reviewer_17,Major error,No issues,Round 1
+Reviewer_21,Major error,No issues,Round 1
+Reviewer_21,Major error,No issues,Round 1
+Reviewer_21,Major error,No issues,Round 1
+Reviewer_04,Major error,No issues,Round 1
+Reviewer_04,Major error,No issues,Round 1
+Reviewer_04,Major error,No issues,Round 1
+Reviewer_26,Major error,No issues,Round 1
+Reviewer_26,Major error,No issues,Round 1
+Reviewer_26,Major error,No issues,Round 1
+Reviewer_27,Major error,No issues,Round 1
+Reviewer_27,Major error,No issues,Round 1
+Reviewer_27,Major error,No issues,Round 1
+Reviewer_13,Major error,Missing a major error,Round 1
+Reviewer_13,Major error,No issues,Round 1
+Reviewer_13,Major error,Missing a major error,Round 1
+Reviewer_22,Major error,Missing a major error,Round 1
+Reviewer_22,Major error,Missing a major error,Round 1
+Reviewer_22,Major error,Missing a major error,Round 1
+Reviewer_10,Major error,No issues,Round 1
+Reviewer_10,Major error,No issues,Round 1
+Reviewer_10,Major error,Missing a major error,Round 1
+Reviewer_20,Major error,No issues,Round 1
+Reviewer_20,Major error,No issues,Round 1
+Reviewer_20,Major error,No issues,Round 1
+Reviewer_08,Major error,No issues,Round 1
+Reviewer_08,Major error,No issues,Round 1
+Reviewer_08,Major error,No issues,Round 1
+Reviewer_02,Major error,No issues,Round 1
+Reviewer_02,Major error,No issues,Round 1
+Reviewer_02,Major error,No issues,Round 1
+Reviewer_06,Major error,No issues,Round 1
+Reviewer_06,Major error,No issues,Round 1
+Reviewer_06,Major error,Missing a major error,Round 1
+Reviewer_07,Major error,Missing a major error,Round 1
+Reviewer_07,Major error,Missing a major error,Round 1
+Reviewer_07,Major error,Missing a major error,Round 1
+Reviewer_12,Major error,No issues,Round 1
+Reviewer_12,Major error,No issues,Round 1
+Reviewer_12,Major error,No issues,Round 1
+Reviewer_09,Major error,No issues,Round 1
+Reviewer_09,Major error,No issues,Round 1
+Reviewer_09,Major error,No issues,Round 1
+Reviewer_25,Major error,Missing a major error,Round 1
+Reviewer_25,Major error,No issues,Round 1
+Reviewer_25,Major error,No issues,Round 1
+Reviewer_18,Major error,No issues,Round 1
+Reviewer_18,Major error,No issues,Round 1
+Reviewer_18,Major error,No issues,Round 1
+Reviewer_19,Major error,No issues,Round 1
+Reviewer_19,Major error,No issues,Round 1
+Reviewer_19,Major error,No issues,Round 1
+Reviewer_05,Major error,Missing a major error,Round 1
+Reviewer_05,Major error,Subjective issues penalized,Round 1
+Reviewer_05,Major error,No issues,Round 1
+Reviewer_24,Major error,No issues,Round 1
+Reviewer_24,Major error,Misleading feedback,Round 1
+Reviewer_24,Major error,Subjective issues penalized,Round 1
+Reviewer_24,Major error,No issues,Round 1
+Reviewer_01,Major error,Misleading feedback,Round 1
+Reviewer_01,Major error,Subjective issues penalized,Round 1
+Reviewer_01,Major error,Missing a major error,Round 1
+Reviewer_01,Major error,Misleading feedback,Round 1
+Reviewer_01,Major error,Subjective issues penalized,Round 1
+Reviewer_07,Major error,No issues,Round 2
+Reviewer_07,Major error,Missing a major error,Round 2
+Reviewer_23,Major error,No issues,Round 2
+Reviewer_23,Major error,No issues,Round 2
+Reviewer_23,Major error,No issues,Round 2
+Reviewer_17,Major error,No issues,Round 2
+Reviewer_17,Major error,No issues,Round 2
+Reviewer_16,Major error,False FPSO,Round 1
+Reviewer_16,Major error,Missing a major error,Round 1
+Reviewer_16,Major error,False FPSO,Round 1
+Reviewer_16,Major error,Missing a major error,Round 1
+Reviewer_16,Major error,False FPSO,Round 1
+Reviewer_22,Major error,No issues,Round 2
+Reviewer_22,Major error,No issues,Round 2
+Reviewer_16,Major error,False FPSO,Round 1
+Reviewer_16,Major error,Task-specific issue,Round 1
+Reviewer_22,Major error,No issues,Round 2
+Reviewer_19,Major error,No issues,Round 2
+Reviewer_16,Major error,False FPSO,Round 1
+Reviewer_16,Major error,Missing a minor error,Round 1
+Reviewer_19,Major error,Misleading feedback,Round 2
+Reviewer_05,Major error,No issues,Round 2
+Reviewer_05,Major error,No issues,Round 2
+Reviewer_05,Major error,No issues,Round 2
+Reviewer_16,Major error,Missing a major error,Round 1
+Reviewer_11,Major error,No issues,Round 2
+Reviewer_11,Major error,No issues,Round 2
+Reviewer_11,Major error,No issues,Round 2
+Reviewer_10,Major error,No issues,Round 2
+Reviewer_13,Major error,No issues,Round 2
+Reviewer_13,Major error,Task-specific issue,Round 2
+Reviewer_13,Major error,Task-specific issue,Round 2
+Reviewer_10,Major error,No issues,Round 2
+Reviewer_10,Major error,No issues,Round 2
+Reviewer_21,Major error,No issues,Round 2
+Reviewer_21,Major error,No issues,Round 2
+Reviewer_21,Major error,No issues,Round 2
+Reviewer_15,Major error,No issues,Round 2
+Reviewer_15,Major error,No issues,Round 2
+Reviewer_15,Major error,No issues,Round 2
+Reviewer_25,Major error,Missing a major error,Round 2
+Reviewer_25,Major error,Missing a minor error,Round 2
+Reviewer_25,Major error,No issues,Round 2
+Reviewer_14,Major error,No issues,Round 2
+Reviewer_14,Major error,No issues,Round 2
+Reviewer_14,Major error,No issues,Round 2
+Reviewer_28,Major error,No issues,Round 2
+Reviewer_28,Major error,No issues,Round 2
+Reviewer_28,Major error,No issues,Round 2
+Reviewer_26,Major error,No issues,Round 2
+Reviewer_26,Major error,No issues,Round 2
+Reviewer_26,Major error,No issues,Round 2
+Reviewer_04,Major error,No issues,Round 2
+Reviewer_04,Major error,No issues,Round 2
+Reviewer_04,Major error,No issues,Round 2
+Reviewer_08,Major error,No issues,Round 2
+Reviewer_08,Major error,No issues,Round 2
+Reviewer_08,Major error,No issues,Round 2
+Reviewer_27,Major error,No issues,Round 2
+Reviewer_27,Major error,No issues,Round 2
+Reviewer_27,Major error,No issues,Round 2
+Reviewer_02,Major error,Missing a major error,Round 2
+Reviewer_02,Major error,No issues,Round 2
+Reviewer_02,Major error,No issues,Round 2
+Reviewer_09,Major error,No issues,Round 2
+Reviewer_09,Major error,Missing a major error,Round 2
+Reviewer_09,Major error,Missing a minor error,Round 2
+Reviewer_20,Major error,No issues,Round 2
+Reviewer_20,Major error,No issues,Round 2
+Reviewer_20,Major error,No issues,Round 2
+Reviewer_06,Major error,No issues,Round 2
+Reviewer_06,Major error,No issues,Round 2
+Reviewer_06,Major error,No issues,Round 2
+Reviewer_12,Major error,No issues,Round 2
+Reviewer_12,Major error,No issues,Round 2
+Reviewer_12,Major error,No issues,Round 2
+Reviewer_18,Major error,No issues,Round 2
+Reviewer_18,Major error,No issues,Round 2
+Reviewer_18,Major error,No issues,Round 2
+Reviewer_24,Major error,No issues,Round 2
+Reviewer_24,Major error,No issues,Round 2
+Reviewer_24,Major error,Misleading feedback,Round 2
+Reviewer_16,Major error,No issues,Round 3
+Reviewer_16,Major error,No issues,Round 3
+Reviewer_16,Major error,Missing a minor error,Round 3
+Reviewer_25,Major error,No issues,Round 3
+Reviewer_25,Major error,No issues,Round 3
+Reviewer_25,Major error,No issues,Round 3
+Reviewer_01,Major error,Misleading feedback,Round 3
+Reviewer_01,Major error,Subjective issues penalized,Round 3
+Reviewer_11,Minor error,Missing a minor error,Round 1
+Reviewer_28,Minor error,No issues,Round 1
+Reviewer_15,Minor error,Missing a minor error,Round 1
+Reviewer_03,Minor error,No issues,Round 1
+Reviewer_28,Minor error,Missing a minor error,Round 1
+Reviewer_11,Minor error,No issues,Round 1
+Reviewer_11,Minor error,No issues,Round 1
+Reviewer_15,Minor error,No issues,Round 1
+Reviewer_03,Minor error,Missing a minor error,Round 1
+Reviewer_03,Minor error,No issues,Round 1
+Reviewer_15,Minor error,No issues,Round 1
+Reviewer_23,Minor error,No issues,Round 1
+Reviewer_23,Minor error,No issues,Round 1
+Reviewer_23,Minor error,No issues,Round 1
+Reviewer_14,Minor error,No issues,Round 1
+Reviewer_14,Minor error,No issues,Round 1
+Reviewer_14,Minor error,Task-specific issue,Round 1
+Reviewer_14,Minor error,Missing a minor error,Round 1
+Reviewer_17,Minor error,Missing a minor error,Round 1
+Reviewer_17,Minor error,No issues,Round 1
+Reviewer_17,Minor error,Missing a minor error,Round 1
+Reviewer_17,Minor error,Task-specific issue,Round 1
+Reviewer_21,Minor error,No issues,Round 1
+Reviewer_21,Minor error,Missing a minor error,Round 1
+Reviewer_21,Minor error,General comment penalized as minor issue,Round 1
+Reviewer_04,Minor error,Missing a minor error,Round 1
+Reviewer_04,Minor error,Task-specific issue,Round 1
+Reviewer_04,Minor error,Missing a minor error,Round 1
+Reviewer_04,Minor error,Missing a minor error,Round 1
+Reviewer_04,Minor error,Task-specific issue,Round 1
+Reviewer_26,Minor error,No issues,Round 1
+Reviewer_26,Minor error,Task-specific issue,Round 1
+Reviewer_26,Minor error,Task-specific issue,Round 1
+Reviewer_27,Minor error,No issues,Round 1
+Reviewer_27,Minor error,No issues,Round 1
+Reviewer_27,Minor error,No issues,Round 1
+Reviewer_13,Minor error,Task-specific issue,Round 1
+Reviewer_13,Minor error,No issues,Round 1
+Reviewer_13,Minor error,No issues,Round 1
+Reviewer_22,Minor error,Missing a minor error,Round 1
+Reviewer_22,Minor error,Task-specific issue,Round 1
+Reviewer_22,Minor error,Missing a minor error,Round 1
+Reviewer_22,Minor error,Task-specific issue,Round 1
+Reviewer_22,Minor error,No issues,Round 1
+Reviewer_10,Minor error,No issues,Round 1
+Reviewer_10,Minor error,No issues,Round 1
+Reviewer_10,Minor error,No issues,Round 1
+Reviewer_20,Minor error,No issues,Round 1
+Reviewer_20,Minor error,Task-specific issue,Round 1
+Reviewer_20,Minor error,Missing a minor error,Round 1
+Reviewer_08,Minor error,Missing a minor error,Round 1
+Reviewer_08,Minor error,Missing a minor error,Round 1
+Reviewer_08,Minor error,Task-specific issue,Round 1
+Reviewer_08,Minor error,No issues,Round 1
+Reviewer_02,Minor error,Missing a minor error,Round 1
+Reviewer_02,Minor error,No issues,Round 1
+Reviewer_02,Minor error,Task-specific issue,Round 1
+Reviewer_06,Minor error,Task-specific issue,Round 1
+Reviewer_06,Minor error,Task-specific issue,Round 1
+Reviewer_06,Minor error,No issues,Round 1
+Reviewer_07,Minor error,Missing a minor error,Round 1
+Reviewer_07,Minor error,Task-specific issue,Round 1
+Reviewer_07,Minor error,Missing a minor error,Round 1
+Reviewer_07,Minor error,Task-specific issue,Round 1
+Reviewer_07,Minor error,Missing a minor error,Round 1
+Reviewer_07,Minor error,Task-specific issue,Round 1
+Reviewer_12,Minor error,No issues,Round 1
+Reviewer_12,Minor error,No issues,Round 1
+Reviewer_12,Minor error,No issues,Round 1
+Reviewer_09,Minor error,No issues,Round 1
+Reviewer_09,Minor error,No issues,Round 1
+Reviewer_09,Minor error,No issues,Round 1
+Reviewer_25,Minor error,Missing a minor error,Round 1
+Reviewer_25,Minor error,Task-specific issue,Round 1
+Reviewer_25,Minor error,Missing a minor error,Round 1
+Reviewer_25,Minor error,Misleading feedback,Round 1
+Reviewer_18,Minor error,Task-specific issue,Round 1
+Reviewer_18,Minor error,Task-specific issue,Round 1
+Reviewer_18,Minor error,No issues,Round 1
+Reviewer_19,Minor error,Subjective issues penalized,Round 1
+Reviewer_19,Minor error,Task-specific issue,Round 1
+Reviewer_19,Minor error,Missing a minor error,Round 1
+Reviewer_19,Minor error,Task-specific issue,Round 1
+Reviewer_19,Minor error,Subjective issues penalized,Round 1
+Reviewer_19,Minor error,Misleading feedback,Round 1
+Reviewer_19,Minor error,Subjective issues penalized,Round 1
+Reviewer_19,Minor error,Task-specific issue,Round 1
+Reviewer_05,Minor error,Missing a minor error,Round 1
+Reviewer_05,Minor error,Task-specific issue,Round 1
+Reviewer_05,Minor error,No issues,Round 1
+Reviewer_05,Minor error,No issues,Round 1
+Reviewer_24,Minor error,No issues,Round 1
+Reviewer_24,Minor error,Task-specific issue,Round 1
+Reviewer_24,Minor error,Missing a minor error,Round 1
+Reviewer_01,Minor error,Task-specific issue,Round 1
+Reviewer_01,Minor error,Task-specific issue,Round 1
+Reviewer_07,Minor error,Missing a minor error,Round 2
+Reviewer_07,Minor error,Task-specific issue,Round 2
+Reviewer_07,Minor error,Task-specific issue,Round 2
+Reviewer_07,Minor error,Missing a minor error,Round 2
+Reviewer_23,Minor error,No issues,Round 2
+Reviewer_23,Minor error,Task-specific issue,Round 2
+Reviewer_23,Minor error,Missing a minor error,Round 2
+Reviewer_23,Minor error,Missing a minor error,Round 2
+Reviewer_23,Minor error,Task-specific issue,Round 2
+Reviewer_17,Minor error,Missing a minor error,Round 2
+Reviewer_17,Minor error,Task-specific issue,Round 2
+Reviewer_17,Minor error,Missing a minor error,Round 2
+Reviewer_17,Minor error,Task-specific issue,Round 2
+Reviewer_16,Minor error,Missing a minor error,Round 1
+Reviewer_16,Minor error,Missing a minor error,Round 1
+Reviewer_16,Minor error,Task-specific issue,Round 1
+Reviewer_16,Minor error,Missing a minor error,Round 1
+Reviewer_22,Minor error,No issues,Round 2
+Reviewer_22,Minor error,No issues,Round 2
+Reviewer_16,Minor error,Task-specific issue,Round 1
+Reviewer_16,Minor error,Missing a minor error,Round 1
+Reviewer_22,Minor error,No issues,Round 2
+Reviewer_19,Minor error,Subjective issues penalized,Round 2
+Reviewer_19,Minor error,General comment penalized as minor issue,Round 2
+Reviewer_19,Minor error,Task-specific issue,Round 2
+Reviewer_19,Minor error,Misleading feedback,Round 2
+Reviewer_16,Minor error,Task-specific issue,Round 1
+Reviewer_16,Minor error,False FPSO,Round 1
+Reviewer_19,Minor error,Subjective issues penalized,Round 2
+Reviewer_05,Minor error,Missing a minor error,Round 2
+Reviewer_05,Minor error,No issues,Round 2
+Reviewer_05,Minor error,Missing a minor error,Round 2
+Reviewer_16,Minor error,Missing a minor error,Round 1
+Reviewer_11,Minor error,Missing a minor error,Round 2
+Reviewer_11,Minor error,No issues,Round 2
+Reviewer_11,Minor error,No issues,Round 2
+Reviewer_10,Minor error,Missing a minor error,Round 2
+Reviewer_10,Minor error,Task-specific issue,Round 2
+Reviewer_13,Minor error,General comment penalized as minor issue,Round 2
+Reviewer_13,Minor error,Subjective issues penalized,Round 2
+Reviewer_13,Minor error,Task-specific issue,Round 2
+Reviewer_13,Minor error,Misleading feedback,Round 2
+Reviewer_10,Minor error,No issues,Round 2
+Reviewer_10,Minor error,No issues,Round 2
+Reviewer_21,Minor error,Task-specific issue,Round 2
+Reviewer_21,Minor error,No issues,Round 2
+Reviewer_21,Minor error,No issues,Round 2
+Reviewer_15,Minor error,Missing a minor error,Round 2
+Reviewer_15,Minor error,No issues,Round 2
+Reviewer_15,Minor error,No issues,Round 2
+Reviewer_25,Minor error,No issues,Round 2
+Reviewer_25,Minor error,No issues,Round 2
+Reviewer_25,Minor error,Missing a minor error,Round 2
+Reviewer_14,Minor error,No issues,Round 2
+Reviewer_14,Minor error,No issues,Round 2
+Reviewer_14,Minor error,No issues,Round 2
+Reviewer_28,Minor error,No issues,Round 2
+Reviewer_28,Minor error,No issues,Round 2
+Reviewer_28,Minor error,Task-specific issue,Round 2
+Reviewer_26,Minor error,No issues,Round 2
+Reviewer_26,Minor error,Subjective issues penalized,Round 2
+Reviewer_26,Minor error,Task-specific issue,Round 2
+Reviewer_04,Minor error,Missing a minor error,Round 2
+Reviewer_04,Minor error,No issues,Round 2
+Reviewer_04,Minor error,Missing a minor error,Round 2
+Reviewer_08,Minor error,Missing a minor error,Round 2
+Reviewer_08,Minor error,No issues,Round 2
+Reviewer_08,Minor error,No issues,Round 2
+Reviewer_27,Minor error,No issues,Round 2
+Reviewer_27,Minor error,No issues,Round 2
+Reviewer_27,Minor error,No issues,Round 2
+Reviewer_02,Minor error,No issues,Round 2
+Reviewer_02,Minor error,Missing a minor error,Round 2
+Reviewer_02,Minor error,Missing a minor error,Round 2
+Reviewer_09,Minor error,Missing a minor error,Round 2
+Reviewer_09,Minor error,Missing a minor error,Round 2
+Reviewer_09,Minor error,Missing a minor error,Round 2
+Reviewer_20,Minor error,Missing a minor error,Round 2
+Reviewer_20,Minor error,No issues,Round 2
+Reviewer_20,Minor error,No issues,Round 2
+Reviewer_06,Minor error,No issues,Round 2
+Reviewer_06,Minor error,Missing a minor error,Round 2
+Reviewer_06,Minor error,No issues,Round 2
+Reviewer_12,Minor error,No issues,Round 2
+Reviewer_12,Minor error,No issues,Round 2
+Reviewer_12,Minor error,No issues,Round 2
+Reviewer_18,Minor error,Missing a minor error,Round 2
+Reviewer_18,Minor error,No issues,Round 2
+Reviewer_18,Minor error,Missing a minor error,Round 2
+Reviewer_24,Minor error,No issues,Round 2
+Reviewer_24,Minor error,No issues,Round 2
+Reviewer_24,Minor error,No issues,Round 2
+Reviewer_16,Minor error,No issues,Round 3
+Reviewer_16,Minor error,Missing a minor error,Round 3
+Reviewer_16,Minor error,Missing a minor error,Round 3
+Reviewer_25,Minor error,No issues,Round 3
+Reviewer_25,Minor error,Missing a minor error,Round 3
+Reviewer_25,Minor error,Missing a minor error,Round 3
+Reviewer_01,Minor error,Other,Round 3

@@ -1,0 +1,165 @@
+Date,Reviewer Name,Task Link,QC CHECKER,Initial Status,Error Severity,# General comments,# Minor errors,# Major errors,Reviewer Notes,Likert score system,Noticed,Error category Major,Error category Minor,Round number
+2026-04-05,Reviewer_11,N/A,QC_Lead_04,Revise,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-04-06,Reviewer_28,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-07,Reviewer_15,N/A,QC_Lead_04,Revise,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-04-07,Reviewer_03,N/A,QC_Lead_04,Revise,Major error,0,0,1,N/A,,1.0,Missing a major error,No issues,Round 1
+2026-04-07,Reviewer_28,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-04-08,Reviewer_11,N/A,QC_Lead_04,Passed with notes,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-08,Reviewer_11,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-08,Reviewer_15,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-09,Reviewer_03,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-04-09,Reviewer_03,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-09,Reviewer_15,N/A,QC_Lead_04,Revise,Minor error,1,1,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-15,Reviewer_23,N/A,QC_Lead_04,Passed with notes,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-15,Reviewer_23,N/A,QC_Lead_01,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-15,Reviewer_23,N/A,QC_Lead_04,Revise,Major error,1,1,2,N/A,,1.0,Missing a major error,No issues,Round 1
+2026-04-15,Reviewer_14,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-15,Reviewer_14,N/A,QC_Lead_04,First pass,Minor error,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-15,Reviewer_14,N/A,QC_Lead_04,Revise,Major error,0,1,2,N/A,,1.0,Missing a major error,"Task-specific issue, Missing a minor error",Round 1
+2026-04-16,Reviewer_17,N/A,QC_Lead_04,Revise,Major error,1,0,2,N/A,,1.0,Task-specific issue,Missing a minor error,Round 1
+2026-04-16,Reviewer_17,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-16,Reviewer_17,N/A,QC_Lead_04,Passed with notes,Minor error,1,3,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 1
+2026-04-17,Reviewer_21,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-17,Reviewer_21,N/A,QC_Lead_04,Revise,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-04-17,Reviewer_21,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,General comment penalized as minor issue,Round 1
+2026-04-27,Reviewer_04,N/A,QC_Lead_05,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 1
+2026-04-27,Reviewer_04,N/A,QC_Lead_05,Passed with notes,Minor error,0,2,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-04-27,Reviewer_04,N/A,QC_Lead_05,Revise,Major error,2,3,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 1
+2026-04-21,Reviewer_26,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-21,Reviewer_26,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Task-specific issue,Round 1
+2026-04-21,Reviewer_26,N/A,QC_Lead_04,Passed with notes,General comment for improvement,1,1,0,N/A,,1.0,No issues,Task-specific issue,Round 1
+2026-04-25,Reviewer_27,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-25,Reviewer_27,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-25,Reviewer_27,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-10,Reviewer_13,N/A,QC_Lead_05,Revise,Major error,1,1,1,N/A,,1.0,Missing a major error,Task-specific issue,Round 1
+2026-05-10,Reviewer_13,N/A,QC_Lead_05,First pass,General comment for improvement,3,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-10,Reviewer_13,N/A,QC_Lead_05,Revise,Major error,3,0,1,N/A,,1.0,Missing a major error,No issues,Round 1
+2026-04-29,Reviewer_22,N/A,QC_Lead_04,Revise,Major error,1,1,1,N/A,,1.0,Missing a major error,"Missing a minor error, Task-specific issue",Round 1
+2026-04-29,Reviewer_22,N/A,QC_Lead_04,Revise,Minor error,0,2,1,N/A,,1.0,Missing a major error,"Missing a minor error, Task-specific issue",Round 1
+2026-04-29,Reviewer_22,N/A,QC_Lead_04,Revise,Major error,1,0,1,N/A,,1.0,Missing a major error,No issues,Round 1
+2026-04-30,Reviewer_10,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-30,Reviewer_10,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-30,Reviewer_10,N/A,QC_Lead_04,Revise,Major error,0,0,1,N/A,,1.0,Missing a major error,No issues,Round 1
+2026-04-30,Reviewer_20,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-04-30,Reviewer_20,N/A,QC_Lead_04,Revise,Minor error,0,1,0,N/A,,1.0,No issues,Task-specific issue,Round 1
+2026-04-30,Reviewer_20,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-05-02,Reviewer_08,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-05-02,Reviewer_08,N/A,QC_Lead_04,Revise,Minor error,1,1,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 1
+2026-05-02,Reviewer_08,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-07,Reviewer_02,N/A,QC_Lead_04,Passed with notes,General comment for improvement,2,0,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-05-07,Reviewer_02,N/A,QC_Lead_04,First pass,General comment for improvement,2,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-07,Reviewer_02,N/A,QC_Lead_04,Passed with notes,Minor error,0,2,0,N/A,,1.0,No issues,Task-specific issue,Round 1
+2026-05-07,Reviewer_06,N/A,QC_Lead_04,Passed with notes,Minor error,0,2,0,N/A,,1.0,No issues,Task-specific issue,Round 1
+2026-05-07,Reviewer_06,N/A,QC_Lead_04,Revise,Minor error,0,2,0,N/A,,1.0,No issues,Task-specific issue,Round 1
+2026-05-07,Reviewer_06,N/A,QC_Lead_04,Revise,Major error,1,0,1,N/A,,1.0,Missing a major error,No issues,Round 1
+2026-05-10,Reviewer_07,N/A,QC_Lead_04,Revise,Major error,2,1,1,N/A,,1.0,Missing a major error,"Missing a minor error, Task-specific issue",Round 1
+2026-05-07,Reviewer_07,N/A,QC_Lead_04,Revise,Major error,1,0,2,N/A,,1.0,Missing a major error,"Missing a minor error, Task-specific issue",Round 1
+2026-05-07,Reviewer_07,N/A,QC_Lead_04,Revise,Major error,0,1,3,N/A,,1.0,Missing a major error,"Missing a minor error, Task-specific issue",Round 1
+2026-05-16,Reviewer_12,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-16,Reviewer_12,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-16,Reviewer_12,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-19,Reviewer_09,N/A,QC_Lead_04,Passed with notes,,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-19,Reviewer_09,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-05-19,Reviewer_09,N/A,QC_Lead_04,First pass,,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-06-26,Reviewer_25,N/A,QC_Lead_04,Passed with notes,Minor error,0,3,1,N/A,,1.0,Missing a major error,"Missing a minor error, Task-specific issue",Round 1
+2026-06-26,Reviewer_25,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-06-26,Reviewer_25,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Misleading feedback,Round 1
+2026-06-28,Reviewer_18,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Task-specific issue,Round 1
+2026-06-28,Reviewer_18,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Task-specific issue,Round 1
+2026-06-28,Reviewer_18,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-06-29,Reviewer_19,N/A,QC_Lead_04,Passed with notes,Minor error,0,2,0,N/A,,1.0,No issues,"Subjective issues penalized, Task-specific issue",Round 1
+2026-06-29,Reviewer_19,N/A,QC_Lead_04,Passed with notes,Minor error,0,5,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue, Subjective issues penalized",Round 1
+2026-06-29,Reviewer_19,N/A,QC_Lead_04,Passed with notes,Minor error,1,2,0,N/A,,1.0,No issues,"Misleading feedback, Subjective issues penalized, Task-specific issue",Round 1
+2026-07-05,Reviewer_05,N/A,QC_Lead_04,Passed with notes,Major error,0,1,1,N/A,,1.0,Missing a major error,"Missing a minor error, Task-specific issue",Round 1
+2026-07-05,Reviewer_05,N/A,QC_Lead_04,Passed with notes,Major error,1,2,0,N/A,,1.0,Subjective issues penalized,No issues,Round 1
+2026-07-05,Reviewer_05,N/A,QC_Lead_04,Passed with notes,,1,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-07-20,Reviewer_24,N/A,QC_Lead_04,Passed with notes,Minor error,2,0,0,N/A,,1.0,No issues,No issues,Round 1
+2026-07-20,Reviewer_24,N/A,QC_Lead_04,Revise,Major error,2,1,1,N/A,,1.0,"Misleading feedback, Subjective issues penalized",Task-specific issue,Round 1
+2026-07-20,Reviewer_24,N/A,QC_Lead_04,Passed with notes,Minor error,2,1,0,N/A,,1.0,No issues,Missing a minor error,Round 1
+2026-07-21,Reviewer_01,N/A,QC_Lead_04,Revise,Major error,2,3,1,N/A,,1.0,"Misleading feedback, Subjective issues penalized, Missing a major error",Task-specific issue,Round 1
+2026-07-20,Reviewer_01,N/A,QC_Lead_04,Revise,Major error,2,1,2,N/A,,1.0,"Misleading feedback, Subjective issues penalized",Task-specific issue,Round 1
+2026-07-27,Reviewer_07,N/A,QC_Lead_04,Passed with notes,Minor error,0,4,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 2
+2026-07-27,Reviewer_07,N/A,QC_Lead_04,Passed with notes,Major error,3,2,1,N/A,,1.0,Missing a major error,"Task-specific issue, Missing a minor error",Round 2
+2026-07-27,Reviewer_23,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-07-27,Reviewer_23,N/A,QC_Lead_04,Passed with notes,Minor error,1,2,0,N/A,,1.0,No issues,"Task-specific issue, Missing a minor error",Round 2
+2026-07-27,Reviewer_23,N/A,QC_Lead_04,Revise,Minor error,1,1,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 2
+2026-08-05,Reviewer_17,N/A,QC_Lead_04,Passed with notes,Minor error,3,2,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 2
+2026-08-05,Reviewer_17,N/A,QC_Lead_04,Passed with notes,Minor error,1,2,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 2
+2026-08-08,Reviewer_16,N/A,QC_Lead_04,Revise,Major error,0,2,2,N/A,,1.0,"False FPSO, Missing a major error",Missing a minor error,Round 1
+2026-08-08,Reviewer_16,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,False FPSO,Missing a minor error,Round 1
+2026-08-08,Reviewer_16,N/A,QC_Lead_04,Revise,Major error,0,3,1,N/A,,1.0,"Missing a major error, False FPSO","Task-specific issue, Missing a minor error",Round 1
+2026-08-13,Reviewer_22,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-13,Reviewer_22,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-14,Reviewer_16,N/A,QC_Lead_03,Revise,Major error,0,2,1,N/A,,1.0,"False FPSO, Task-specific issue","Task-specific issue, Missing a minor error",Round 1
+2026-08-16,Reviewer_22,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-16,Reviewer_19,N/A,QC_Lead_04,Revise,Minor error,1,3,0,N/A,,1.0,No issues,"Subjective issues penalized, General comment penalized as minor issue, Task-specific issue, Misleading feedback",Round 2
+2026-08-19,Reviewer_16,N/A,QC_Lead_04,Revise,Major error,0,1,1,N/A,,1.0,"False FPSO, Missing a minor error","Task-specific issue, False FPSO",Round 1
+2026-08-19,Reviewer_19,N/A,QC_Lead_04,Revise,Major error,1,1,1,N/A,,1.0,Misleading feedback,Subjective issues penalized,Round 2
+2026-08-20,Reviewer_05,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-08-20,Reviewer_05,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-20,Reviewer_05,N/A,QC_Lead_04,Passed with notes,Minor error,0,2,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-08-21,Reviewer_16,N/A,QC_Lead_04,Revise,Major error,0,1,1,N/A,,1.0,Missing a major error,Missing a minor error,Round 1
+2026-08-22,Reviewer_11,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-08-22,Reviewer_11,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-22,Reviewer_11,N/A,QC_Lead_04,First pass,General comment for improvement,2,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-22,Reviewer_10,N/A,QC_Lead_04,Revise,Minor error,1,2,0,N/A,,1.0,No issues,"Missing a minor error, Task-specific issue",Round 2
+2026-08-25,Reviewer_13,N/A,QC_Lead_02,Passed with notes,Minor error,1,3,0,N/A,,,No issues,General comment penalized as minor issue,Round 2
+2026-08-25,Reviewer_13,N/A,QC_Lead_02,Passed with notes,Major error,1,3,1,N/A,,,Task-specific issue,"Subjective issues penalized, Task-specific issue",Round 2
+2026-08-25,Reviewer_13,N/A,QC_Lead_02,Passed with notes,Major error,2,1,1,N/A,,,Task-specific issue,Misleading feedback,Round 2
+2026-08-25,Reviewer_10,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-26,Reviewer_10,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-27,Reviewer_21,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Task-specific issue,Round 2
+2026-08-27,Reviewer_21,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-28,Reviewer_21,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-28,Reviewer_15,N/A,QC_Lead_04,Passed with notes,General comment for improvement,2,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-08-28,Reviewer_15,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-29,Reviewer_15,N/A,QC_Lead_04,Passed with notes,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-29,Reviewer_25,N/A,QC_Lead_04,Revise,Major error,0,0,1,N/A,,1.0,Missing a major error,No issues,Round 2
+2026-08-30,Reviewer_25,N/A,QC_Lead_04,Revise,Major error,0,0,1,N/A,,1.0,Missing a minor error,No issues,Round 2
+2026-08-30,Reviewer_25,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-08-30,Reviewer_14,N/A,QC_Lead_04,Passed with notes,Praise,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-30,Reviewer_14,N/A,QC_Lead_04,Passed with notes,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-31,Reviewer_14,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-08-31,Reviewer_28,N/A,QC_Lead_04,Passed with notes,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-01,Reviewer_28,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-01,Reviewer_28,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Task-specific issue,Round 2
+2026-09-02,Reviewer_26,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-03,Reviewer_26,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Subjective issues penalized,Round 2
+2026-09-03,Reviewer_26,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Task-specific issue,Round 2
+2026-09-03,Reviewer_04,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-03,Reviewer_04,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-04,Reviewer_04,N/A,QC_Lead_04,Revise,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-05,Reviewer_08,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-04,Reviewer_08,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-04,Reviewer_08,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-05,Reviewer_27,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-05,Reviewer_27,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-05,Reviewer_27,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-07,Reviewer_02,N/A,QC_Lead_04,Revise,Major error,0,0,1,N/A,,1.0,Missing a major error,No issues,Round 2
+2026-09-07,Reviewer_02,N/A,QC_Lead_04,Revise,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-07,Reviewer_02,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-03,Reviewer_09,N/A,QC_Lead_02,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-03,Reviewer_09,N/A,QC_Lead_02,Revise,Major error,1,3,1,N/A,,1.0,Missing a major error,Missing a minor error,Round 2
+2026-09-03,Reviewer_09,N/A,QC_Lead_02,Revise,Major error,0,3,1,N/A,,1.0,Missing a minor error,Missing a minor error,Round 2
+2026-09-08,Reviewer_20,N/A,QC_Lead_04,Passed with notes,Minor error,1,2,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-09,Reviewer_20,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-09,Reviewer_20,N/A,QC_Lead_04,Passed with notes,Minor error,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-10,Reviewer_06,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-10,Reviewer_06,N/A,QC_Lead_04,Revise,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-10,Reviewer_06,N/A,QC_Lead_04,Passed with notes,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-11,Reviewer_12,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-11,Reviewer_12,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-11,Reviewer_12,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-12,Reviewer_18,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-14,Reviewer_18,N/A,QC_Lead_04,Passed with notes,General comment for improvement,1,0,0,N/A,,1.0,No issues,No issues,Round 2
+2026-09-15,Reviewer_18,N/A,QC_Lead_04,Passed with notes,Minor error,0,1,0,N/A,,1.0,No issues,Missing a minor error,Round 2
+2026-09-17,Reviewer_24,N/A,QC_Lead_04,First pass,Praise,0,0,0,N/A,,,No issues,No issues,Round 2
+2026-09-17,Reviewer_24,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,,,No issues,No issues,Round 2
+2026-09-17,Reviewer_24,N/A,QC_Lead_04,Revise,Major error,0,0,1,N/A,,,Misleading feedback,No issues,Round 2
+2026-11-04,Reviewer_16,N/A,QC_Lead_04,Passed with notes,General comment for improvement,2,0,0,N/A,6,,No issues,No issues,Round 3
+2026-11-04,Reviewer_16,N/A,QC_Lead_04,Passed with notes,Minor error,0,2,0,N/A,5,,No issues,Missing a minor error,Round 3
+2026-11-09,Reviewer_16,N/A,QC_Lead_04,Revise,Major error,1,5,1,N/A,1,,Missing a minor error,Missing a minor error,Round 3
+2026-11-05,Reviewer_25,N/A,QC_Lead_04,First pass,General comment for improvement,1,0,0,N/A,6,,No issues,No issues,Round 3
+2026-11-05,Reviewer_25,N/A,QC_Lead_04,Passed with notes,Minor error,1,1,0,N/A,tbd,,No issues,Missing a minor error,Round 3
+2026-11-07,Reviewer_25,N/A,QC_Lead_04,Passed with notes,Minor error,0,2,0,N/A,5,,No issues,Missing a minor error,Round 3
+2026-11-08,Reviewer_01,N/A,QC_Lead_04,Revise,Major error,2,2,1,N/A,2,,"Misleading feedback, Subjective issues penalized",Other,Round 3
